@@ -1,3 +1,3 @@
 **Concept**
 
-:+1: [Ideas & Concepts](https://github.com/Nowyme/BlockTechgenius/wiki/Design-&-Styling)
+* :+1: [Ideas & Concepts](https://github.com/Nowyme/BlockTechgenius/wiki/Design-&-Styling)
