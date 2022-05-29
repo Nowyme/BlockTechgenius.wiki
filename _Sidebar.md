@@ -16,11 +16,19 @@
 
 * :twisted_rightwards_arrows: [Version Control](https://github.com/Nowyme/BlockTechgenius/wiki/Version-Control)
 
-* :wrench: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Local-Dev-Environment)
+* :gear: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Local-Dev-Environment)
 
-* :wrench: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Linters-and-Stand)
+* :capital_abcd: [Linters and Standards](https://github.com/Nowyme/BlockTechgenius/wiki/Linters-and-Standards)
+
+* :unlock: [Deployment](https://github.com/Nowyme/BlockTechgenius/wiki/Deployment)
 
 ## **Server-side**
+
+* :rocket: [Templating engine](https://github.com/Nowyme/BlockTechgenius/wiki/Templating-engine)
+
+* :computer: [Application Structure](https://github.com/Nowyme/BlockTechgenius/wiki/Application-Structure)
+
+* :floppy_disk: [Database Structure](https://github.com/Nowyme/BlockTechgenius/wiki/Database-Structure)
 
 ## **Client-side**
 
