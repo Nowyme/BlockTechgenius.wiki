@@ -11,3 +11,11 @@
 * :pencil2: [Design & Styling](https://github.com/Nowyme/BlockTechgenius/wiki/Design-&-Styling)
 
 * :iphone: [Interface](https://github.com/Nowyme/BlockTechgenius/wiki/Interface)
+
+## **Configuration**
+
+## **Server-side**
+
+## **Client-side**
+
+## **Meta**
