@@ -14,6 +14,8 @@
 
 ## **Configuration**
 
+[Version Control](https://github.com/Nowyme/BlockTechgenius/wiki/Version Control)
+
 ## **Server-side**
 
 ## **Client-side**
