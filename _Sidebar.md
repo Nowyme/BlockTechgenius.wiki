@@ -32,4 +32,16 @@
 
 ## **Client-side**
 
+* :arrow_up_down: [Progressive Enhancement](https://github.com/Nowyme/BlockTechgenius/wiki/Progressive-Enhancement)
+
+* :globe_with_meridians: [API's research](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
+
+* :person_bald: [Client-side Component](https://github.com/Nowyme/BlockTechgenius/wiki/Client-side-Component)
+
 ## **Meta**
+
+* :speech_balloon: [Feedback](https://github.com/Nowyme/BlockTechgenius/wiki/Feedback)
+
+*  :interrobang: [Proces](https://github.com/Nowyme/BlockTechgenius/wiki/Proces)
+
+* :open_file_folder: [Resoures](https://github.com/Nowyme/BlockTechgenius/wiki/Resources)
