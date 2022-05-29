@@ -14,7 +14,11 @@
 
 ## **Configuration**
 
-[Version Control](https://github.com/Nowyme/BlockTechgenius/wiki/Version Control)
+* :twisted_rightwards_arrows: [Version Control](https://github.com/Nowyme/BlockTechgenius/wiki/Version-Control)
+
+* :wrench: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Local-Dev-Environment)
+
+* :wrench: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Linters-and-Stand)
 
 ## **Server-side**
 
