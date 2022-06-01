@@ -23,13 +23,17 @@ Mijn database bestaat uit 2 collection van game_collection en user. In de game_c
 }
 ```
 
+![mongo1](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/mongo1.png)
+
 2. Collection van user
 
 ```
 {
   "_id":"ObjectID"
   "name": "string",
-  "movie_id": array,
+  "game_id": array,
  
 }
 ```
+
+![mongo2](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/mongo2.png)
