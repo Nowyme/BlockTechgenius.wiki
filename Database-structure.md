@@ -9,5 +9,27 @@ Mijn database bestaat uit 2 collection van game_collection en user. In de game_c
 
 ## Database Structuur
 
- In MongoDB 
+ In MongoDB ziet het zo eruit:
 
+1. Collection van game_collection
+```
+{
+  "_id":"ObjectID"
+  "name": "string",
+  "genre": array,
+  "platform": "string",
+  "img": "string",
+  "like": boolean
+}
+```
+
+2. Collection van user
+
+```
+{
+  "_id":"ObjectID"
+  "name": "string",
+  "movie_id": array,
+ 
+}
+```
