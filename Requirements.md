@@ -7,3 +7,19 @@ Job stories: Wanneer ik een game maatje zoek, wil ik een game kunnen toevoegen a
 * De gebruiker moet games kunnen filteren.
 * De gebruiker moet games kunnen sorteren.
 * De gebruiker moet hun voortgang(rank) kunnen toevoegen.
+* De gebruiker moet hun leeftijds voorkeur kunnen aangeven.
+
+### Must haves:
+* De gebruiker moet games kunnen toevoegen aan hun library.
+* De gebruiker moet games kunnen verwijderen aan hun library.
+
+### Should haves:
+* De gebruiker moet games kunnen filteren.
+* De gebruiker moet games kunnen sorteren.
+
+### Could haves:
+* De gebruiker moet games kunnen zoeken.
+* De gebruiker moet hun leeftijds voorkeur kunnen aangeven.
+
+### Would haves:
+* De gebruiker moet hun voortgang(rank) kunnen toevoegen.
