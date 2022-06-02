@@ -1,9 +1,12 @@
 ## Moodboard
-Ik heb Dribble gebruikt om inspiratie op te doen en daarbij heb ik een moodboard gemaakt. Ik heb hierbij gekeken naar de kleuren en layout van het ontwerp. Hier heb ik verschillende inzichten kunnen uithalen. Zo zie ik vaak donkere thema's voorbij komen. Daarnaast zie ik vaak card als elementen gebruikt worden voor games covers. 
+Ik heb Dribble gebruikt om inspiratie op te doen en daarbij heb ik een moodboard gemaakt. Ik heb gekeken naar de kleuren en layout van het ontwerp. Hierbij heb ik verschillende inzichten kunnen uithalen. Zo zie ik vaak donkere thema's voorbij komen. Daarnaast worden veel games covers gebruikt.
+
+**mijn moodboard:**
 
 ![moodboard](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/moodboard.png)
 
 ## Design elementen
+Ik heb op basis van mijn moodboard verschillende kleuren gepakt en ook elementen gedesign voor paar elementen van de layout zoals buttons en covers card. 
 
 ![kleur](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/color.png)
 ![elementen](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/element.png)
