@@ -1,6 +1,9 @@
 ## Het project
+Bij dit project is de bedoeling om een matching applicatie te bouwen. Dit hoeft niet perse mensen te matchen maar het kan ook restaurant of andere leuke dingen. Het is zo dat je niet alle functionaliteiten hoeft uit te werken maar dat 1 functionaliteit werkt. Hieronder en verder in mijn wiki houd ik alle processen bij wat ik allemaal heb gedaan om mijn applicatie te bouwen.
 
 ## Ideeën concepten
+Ik ben eerst gaan brainstormen welke leuke concepten ik wil gaan maken. Hierbij heb ik veel van die concepten gebaseerd op mijn hobbies en ook Tinder concepten. Hieronder zie je paar voorbeelden die ik had bedacht.
+
 * Reis maatje, voor bijvoorbeeld naar ski reis te gaan of een groepje op reis te gaan. 
 * Eet maatje in grote steden, Om eet tentjes te proeven in grote steden.
 * Film maatje, om mensen te matchen die naar hetzelfde film gaan.
