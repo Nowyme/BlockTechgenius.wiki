@@ -27,3 +27,6 @@ Volgens gedragspsycholoog [Geert Verheijen](https://www.ru.nl/personen/verheijen
 Uit onderzoeken van Verheijen blijkt ook dat het type game niet vrienden verstrekt maar dat de interactie tussen speles het belangrijkste was. Dus wanneer spelers veel samenwerk vertonen, zorgt ervoor dat je vriendschap sterker worden. 
 
 
+## Bronnen
+
+Cijfers over gamen – GAMENinfo.nl . GAMEinfo. Geraadpleegd op 30 mei 2022, van https://www.gameninfo.nl/feiten/cijfers-over-gamen
