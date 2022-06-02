@@ -7,4 +7,8 @@ Mijn doelgroep zijn mensen die gamen en maatje zoekt om samen te spelen. Gamen i
 
 Volgens onderzoeken van Gameinfo gamet 89% van de scholieren van het basisonderwijs. 38% gamet dagelijks waarvan 41% – 50% jongens en mesjes 12% – 20%. 
 
-In het voorgezet onderwijs gamet ongeveer  68% – 75%  scholieren waarvan 41% bij de jongens en 12% bij de meisjes. Hieruit zie je dat jongens vaker gamen en ook langer gamen. Meer dan de helft van de meisje gamet minder dan een uur per dag. daarentegen speel ongeveer 20% van de jongens meer dan vier uur per dag games te spelen. 
+In het voorgezet onderwijs gamet ongeveer  68% – 75%  scholieren waarvan 41% bij de jongens en 12% bij de meisjes. Hieruit zie je dat jongens vaker gamen en ook langer gamen. Meer dan de helft van de meisje gamet minder dan een uur per dag. Daarentegen gamet ongeveer 20% van de jongens meer dan vier uur per dag.
+
+![jongens ](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/jongens.png)
+
+![meisjes](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/meisjes.png)
