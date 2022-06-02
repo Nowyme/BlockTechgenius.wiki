@@ -1,4 +1,4 @@
-Job stories: Wanneer ik games wil toevoegen aan mijn library, wil ik op verschillende categorieën kunnen filteren, zodat ik makkelijk de games kan vinden waar ik opzoek ben.
+Job stories: Wanneer ik een game maatje zoek, wil ik een game kunnen toevoegen aan mij library, zodat ik gematch kan worden met andere die ook hetzelfde game spelen. 
 
 ## Requirements
 * De gebruiker moet games kunnen toevoegen aan hun library.
