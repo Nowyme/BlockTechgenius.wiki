@@ -1,7 +1,8 @@
-## Doelgroep statistieken
+## Mijn keuze voor doelgroep
 
 Mijn doelgroep zijn mensen die gamen en maatje zoekt om samen te spelen. Gamen is sinds corona tijd heel populair. Veel jongeren hebben wel eens keer gegamet. Uit mijn deskresearch is gebleken dat het moeilijk is om leeftijd te koppelen dus daarom kies ik voor iedereen die gamet. Alleen voor mijn applicatie vind ik belangrijk dat je een keuze kan maken uit welke leeftijdcategorie je wilt spelen.
 
+## Doelgroep statistieken
 
 ![gamers](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/audience.png)
 
