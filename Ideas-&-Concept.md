@@ -12,7 +12,7 @@ Ik ben eerst gaan brainstormen welke leuke concepten ik wil gaan maken. Hierbij 
 
 
 ## Gekozen concept
-Game maatje, om mensen die games spelen te matchen en met elkaar te laten spelen.
+Ik heb uiteindelijk gekozen voor Game maatje, om mensen die hetzelfde game spelen te matchen.
 
 De gebruikers kunnen een account aanmaken en daarmee verschillende games toevoegen aan hun library. 
 Op basis van hun library word er een match gevonden van gebruikers die ook hetzelfde game spelen. 
