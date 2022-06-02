@@ -1,3 +1,5 @@
+## Het project
+
 ## Ideeën concepten
 * Reis maatje, voor bijvoorbeeld naar ski reis te gaan of een groepje op reis te gaan. 
 * Eet maatje in grote steden, Om eet tentjes te proeven in grote steden.
