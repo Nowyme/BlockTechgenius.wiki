@@ -12,3 +12,9 @@ In het voorgezet onderwijs gamet ongeveer  68% – 75%  scholieren waarvan 41% b
 ![jongens ](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/jongens.png)
 
 ![meisjes](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/meisjes.png)
+
+>### Jongeren die gamen met vrienden bouwen sterkere banden op
+
+Volgens gedragspsycholoog [Geert Verheijen](https://www.ru.nl/personen/verheijen-g/) van de Radboud Universiteit kunnen gamers diepere vriendschapsbanden opbouwen door samen videogames te spelen. Dat vind ik belangrijk voor mijn applicatie om mensen samen te connecten. 
+
+
