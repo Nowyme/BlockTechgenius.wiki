@@ -13,3 +13,6 @@ Nadat ik een concept gekozen namelijk Game maatje ben ik verschillende job stori
 * Wanneer ik een bepaalde games niet meer speel, wil ik die game kunnen verwijderen, zodat ik niet meer gematch word met die game. 
 
 * Wanneer ik een game maatje zoek, wil ik een game kunnen toevoegen aan mij library, zodat ik gematch kan worden met andere die ook hetzelfde game spelen. 
+
+## Gekozen job story
+Ik heb gekozen als functionaliteit games toevoegen aan mijn gamelibrary. De gebruiker kan games toevoegen en games verwijderen uit hun library.
