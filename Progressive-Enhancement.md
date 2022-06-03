@@ -1,5 +1,5 @@
 ## Progressive enhancement
-Voor dit project moet je ook een PE hebben. Dit is een stukje functiliteit dat wanneer een applicvtaie niet wwerkt, dan moet de funtiilieit alsnog werken maar dan met beperkingen. 
+Voor dit project moet je ook een PE hebben. Dit is een stukje functionaliteit dat wanneer een applicatie niet werkt, dan moet de functionaliteit alsnog werken maar dan met beperkingen. 
 
 ## Mijn idee
 
