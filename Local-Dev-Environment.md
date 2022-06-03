@@ -1,6 +1,6 @@
-## local development 
+## Local Development 
 
-* **What code editor do you use and why? Tried any different editor?**
+### What code editor do you use and why? Tried any different editor?
 
 1. Atom is mijn eerste code editor, het is simpel en gratis en daarnaast veel plugins om mee te werken. 
 
@@ -12,13 +12,18 @@
 <img src="https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/intellij.png" alt="intellij" width="200"/>
 <img src="https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/vsc.png" alt="vsc" width="200"/>
 
-* **Do you use any specific extensions that you find handy?**\
+### Do you use any specific extensions that you find handy?
 Ik gebruik nu ene paar plugins zoals:
 1. Live server - om automatisch refreshen van pagina
 2. Beautify - Mooie code
 2. CSS formatter - css formating
 2. prettier - Mooie code
 2. ESLint - formating van code
+
+### Do you have any custom dotfiles?
+Ik heb 2 files namelijk:
+* .eslintrc.json
+* .gitignore
 
 
 
