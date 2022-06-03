@@ -44,6 +44,5 @@ git push
 ``
 git pull
 ``
-
-* **Did you have any merge conflicts or problems when merging?**\
+### Did you have any merge conflicts or problems when merging?
 Ik heb geen merge conflict gehad maar wel problemen met merging omdat de main branch verder is dan de local bestand. Ik had in Github bestanden aangepast waardoor ik een error had. Ik heb geprobeerd te pullen maar dat werkt niet waardoor ik ``git pull origin <branch> --rebas`` moest gebruiken en daarna ``git pull``.
