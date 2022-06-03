@@ -36,7 +36,6 @@
 
 * :globe_with_meridians: [API's research](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
 
-* :person_bald: [Client-side Component](https://github.com/Nowyme/BlockTechgenius/wiki/Client-side-Component)
 
 ## **Meta**
 
