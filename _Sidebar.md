@@ -40,7 +40,7 @@
 
 ## **Meta**
 
-* :speech_balloon: [Feedback](https://github.com/Nowyme/BlockTechgenius/wiki/Feedback)
+
 
 *  :interrobang: [Proces](https://github.com/Nowyme/BlockTechgenius/wiki/Proces)
 
