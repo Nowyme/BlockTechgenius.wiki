@@ -13,7 +13,7 @@
 <img src="https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/vsc.png" alt="vsc" width="200"/>
 
 ### Do you use any specific extensions that you find handy?
-Ik gebruik nu ene paar plugins zoals:
+Ik gebruik nu een paar plugins zoals:
 1. Live server - om automatisch refreshen van pagina
 2. Beautify - Mooie code
 2. CSS formatter - css formating
