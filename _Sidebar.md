@@ -36,6 +36,7 @@
 
 * :globe_with_meridians: [API's research](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
 
+* :desktop_computer: [Client-side Component](https://github.com/Nowyme/BlockTechgenius/wiki/Client-side-Component)
 
 ## **Meta**
 
