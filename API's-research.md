@@ -59,6 +59,7 @@ fetch("https://api.twitch.tv/helix/games/top", option)
   .catch((err) => console.error(err));
 ```
 
+
 ## OAuth 2.0
 Voor de public API moest ik wel een API calls doen om de tokens te krijgen. Dit vond ik wel lastig om te doen omdat ik nog niet eerder met een API hebt gewerkt. Ik heb hiervoor `Insomnia` geïnstalleerd en dat werkt ongeveer hetzelfde als `Postman`. Ik moest een account aanmaken bij Twitch en daarna mijn applicatie registreren om Client-id en Secret keys te krijgen. Dit heb ik weer nodig om een POST te sturen naar de API. 
 
