@@ -17,7 +17,7 @@ Ik heb voor mijn applicatie 2 PE kunnen bedenken. Allereerst gebruik ik een web 
 ![webAPIg](https://user-images.githubusercontent.com/90156768/172170592-17b74a83-4773-4423-968d-45d62ccb875f.gif)
 
 ### Public API
-Voor mijn slideshow heb ik alle covers uit de API gehaald. Wanneer Javascript disable is dan wordt standaard covers weergegeven. Dit fallback wanneer geen img kunnen worden weergeven.
+Voor mijn slideshow haal ik alle covers uit de API. Wanneer Javascript niet werkt dan worden er standaard covers weergegeven. Dit is een fallback dat de gebruiker niets van merkt. Ik heb bewust voor dit oplossing gekozen omdat ik belangrijk vind dat de gebruiker niet het idee heeft dat zijn browser geen API kan ophalen of iets mist gaat. Ik had ook voor een error img kunnen gaan maar dat vind ik juist niet passen bij de gebruikservaring.
 
 
 **API covers**\
