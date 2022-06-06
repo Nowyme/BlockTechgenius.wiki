@@ -32,3 +32,47 @@ imgAlt.forEach((slide) => {
   slide.remove();
 });
 ```
+### Accessibility Reduce motion
+Voor sommige mensen zijn bewegingen in een applicatie heel erg storend of ervaren bewegingsziekte. Voor deze mensen heb ik een reduce motion   JS geïmplementeerd. Dit zorgt ervoor dat alle animatie worden gestopt of beperkt. 
+```
+const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+if (!mediaQuery || mediaQuery.matches) {
+  slideAnimation.style.animation = "none";
+}else{
+  slideAnimation.style.animation = "slide 60s ease infinite";
+}
+```
+### Intersection Observer
+Dit laat alleen covers zien wanneer het inbeeld is. Dit geeft een mooie animatie en leuke gebruikerservaring. Wanneer Javascript niet werkt dan zal alle covers te voor schijn komen. 
+```
+const cards = document.querySelectorAll(".card-item");
+
+const options = {
+  root: null,
+  threshold: 0.4,
+  rootMargin: "0px",
+};
+
+const observer = new IntersectionObserver(function (entries, observer) {
+  entries.forEach((entry) => {
+    entry.target.classList.toggle("slide-top", entry.isIntersecting);
+  });
+}, options);
+```
+
+## Code & Support
+Voor dit applicatie heb ik de volgende ES6 features:
+* **const** voor declareren van variable
+* **Arrow** voor functies
+
+### CSS
+Voor CSS heb ik gewerkt met accessibility feature en ook keyframes om animatie te maken. Ik heb daarnaast ook gebruikt gemaakt van custom properties voor de verschillende kleuren. Mijn applicatie is zelf al in darkmode maar als ik een lightmode wilt toevoegen kan dat snel gemaakt worden omdat alles in custom properties is.  
+
+### Browsers
+Ik heb mijn applicatie getest op verschillende browsers en het werkt allemaal. Voor accessibility feature en Javascript moet je bij sommige browsers wel refreshen. 
+* Chrome
+* Edge
+* Brave
+* Safari
+* Firefox
