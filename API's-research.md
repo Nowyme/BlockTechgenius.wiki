@@ -64,4 +64,6 @@ Voor dit API moest ik wel een API calls doen om de tokens te krijgen. Dit vond i
 
 Met Insomnia heb ik dan een post naar de API gestuurd met mijn license en secret keys om zo tokens te krijgen om de API te gebruiken.
 
+![insomnia](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/insomnia.png)
+
 
