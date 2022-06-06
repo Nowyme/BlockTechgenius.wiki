@@ -60,9 +60,9 @@ fetch("https://api.twitch.tv/helix/games/top", option)
 ```
 
 ## OAuth 2.0
-Voor dit API moest ik wel een API calls doen om de tokens te krijgen. Dit vond ik wel lastig om te doen omdat ik nog niet eerder met een API hebt gewerkt. Ik heb hiervoor `Insomnia` geïnstalleerd en dat werkt ongeveer hetzelfde als `Postman`. 
+Voor de public API moest ik wel een API calls doen om de tokens te krijgen. Dit vond ik wel lastig om te doen omdat ik nog niet eerder met een API hebt gewerkt. Ik heb hiervoor `Insomnia` geïnstalleerd en dat werkt ongeveer hetzelfde als `Postman`. Ik moest een account aanmaken bij Twitch en daarna mijn applicatie registreren om Client-id en Secret keys te krijgen. Dit heb ik weer nodig om een POST te sturen naar de API. 
 
-Met Insomnia heb ik dan een post naar de API gestuurd met mijn license en secret keys om zo tokens te krijgen om de API te gebruiken.
+Met Insomnia heb ik dan een POST naar de API gestuurd met mijn Client-id en Secret keys om zo tokens te krijgen om de API te gebruiken.
 
 ![insomnia](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/insomnia.png)
 
