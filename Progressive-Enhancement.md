@@ -5,9 +5,12 @@ altijd werkt op alle moderne en oudere browsers. Wanneer een applicatie niet vol
 ### Voorbeelden
 * **Google search**
  wanneer je Javascript uit hebt dan werken de autocomplete niet maar je kan nog wel handmatig zelf intypen.
+* **Fonts** wanneer je browser niet een fancy font kan laden dan wordt er standaard font gebruikt die op je browser al op zit.
 
 ## Mijn idee
 
-Ik heb voor mijn applicatie 2 PE kunnen bedenken. Allereerst gebruik ik een web API intersection observer en dat houd in dat alle covers worden pas geladen wanneer je pagina in beeld is. Als javascript niet werkt dan laat hij alle covers van de game zien. Dit is voor de gebruiker handig om toch de basis functie van de applicatie te kunnen gebruiken. 
+WEB API
+Ik heb voor mijn applicatie 2 PE kunnen bedenken. Allereerst gebruik ik een web API intersection observer en dat houd in dat alle covers worden pas geladen wanneer het in beeld is. Als javascript niet werkt dan laat hij alle covers van de game zien. Dit is voor de gebruiker handig om toch de basis functie van de applicatie te kunnen gebruiken. 
 
-Als tweede wil ik ook een img carousel gebruiken waar gebruikers kunnen swipen of klikken. Dit werkt met scroll snap maar als javascript niet werkt dan kan je altijd laten scrollen. 
+Public API
+Voor public API heb ik ervoor zorgt dat er een default img komt te staan wanneer het ophalen van covers niet lukt met Javascript.
