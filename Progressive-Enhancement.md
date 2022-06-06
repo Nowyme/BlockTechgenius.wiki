@@ -10,12 +10,18 @@ altijd werkt op alle moderne en oudere browsers. Wanneer een applicatie niet vol
 ## Mijn idee
 
 
-WEB API
+### WEB API
 Ik heb voor mijn applicatie 2 PE kunnen bedenken. Allereerst gebruik ik een web API intersection observer en dat houd in dat alle covers worden pas geladen wanneer het in beeld is. Als javascript niet werkt dan laat hij alle covers van de game zien. Dit is voor de gebruiker handig om toch de basis functie van de applicatie te kunnen gebruiken. 
 
+**Intersection Observer**\
 ![webAPIg](https://user-images.githubusercontent.com/90156768/172170592-17b74a83-4773-4423-968d-45d62ccb875f.gif)
 
-Public API
-Voor public API heb ik ervoor zorgt dat er een default img komt te staan wanneer het ophalen van covers niet lukt met Javascript.
+### Public API
+Voor mijn slideshow heb ik alle covers uit de API gehaald. Wanneer Javascript disable is dan wordt standaard covers weergegeven. Dit fallback wanneer geen img kunnen worden weergeven.
 
-![publicAPI](https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/publicAPI.png)
+
+**API covers**\
+<img src="https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/publicAPI.png" alt="PublicAPI" width="600"/>
+
+**Default covers**\
+<img src="https://github.com/Nowyme/BlockTechgenius/blob/main/static/img/default.png" alt="Default" width="600"/>
