@@ -1,5 +1,10 @@
 ## Progressive enhancement
-Voor dit project moet je ook een PE hebben. Dit is een stukje functionaliteit dat wanneer een applicatie niet werkt, dan moet de functionaliteit alsnog werken maar dan met beperkingen. 
+PE is ontwerp principe waarbij de basis content en functionaliteiten voor zoveel mensen toegankelijk is. Dit is een stukje functionaliteit dat 
+altijd werkt op alle moderne en oudere browsers. Wanneer een applicatie niet volledig werkt, dan moet de functionaliteit alsnog werken maar dan met beperkingen om zo de beste mogelijk gebruikservaring te bieden.
+
+### Voorbeelden
+* **Google search**
+ wanneer je Javascript uit hebt dan werken de autocomplete niet maar je kan nog wel handmatig zelf intypen.
 
 ## Mijn idee
 
