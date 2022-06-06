@@ -36,6 +36,8 @@ const observer = new IntersectionObserver(function (entries, observer) {
   });
 }, options);
 ```
+![webAPIg](https://user-images.githubusercontent.com/90156768/172170592-17b74a83-4773-4423-968d-45d62ccb875f.gif)
+
 Voor Fetch heb ik vooral gebruikt gemaakt om data van de API op te halen. Ik haal hier alle top 10 games covers en dat wordt opgeslagen en uitgeprint.
 
 _Fetch_
